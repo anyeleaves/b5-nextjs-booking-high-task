@@ -1,0 +1,15 @@
+Environment
+-----------
+Timestamp: 2026-12-26T09:34:50
+OS: Windows-11-10.0.26300-SP0
+Hostname: <redacted>
+Node version: v24.17.0
+npm: 11.13.0
+Next.js: 16.5.3
+React: 19.3.1
+Python: 3.13.14
+Workspace initial: workspace/
+Reference: workspace + solution/reference.patch (built in a temporary copy)
+Alternative: workspace + solution/alt.patch (built in a temporary copy)
+Verifier: starts "next start" after "npm install && npm run build" in the target workspace.
+Browser E2E: Playwright with installed Edge channel (headless), timezone Asia/Shanghai; includes the stale-response race.
